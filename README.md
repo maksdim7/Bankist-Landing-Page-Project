@@ -20,3 +20,5 @@ Building a sticky navigation bar that activates smoothly and intelligently
 All these techniques work together to create a responsive, optimized, and visually appealing user interface that feels modern and intuitive.
 
 Bankist is not just a showcase of a landing page—it's a demonstration of my commitment to continuously improving my JavaScript skills and producing clean, efficient, and user-focused web experiences. 😄
+
+This project was created while taking “The Complete JavaScript Course 2025: From Zero to Expert!” by Jonas Schmedtmann on Udemy.
